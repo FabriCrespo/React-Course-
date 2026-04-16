@@ -3,7 +3,6 @@ import { useCounter } from "./useCounter";
 import { renderHook } from "@testing-library/react";
 import { act } from "@testing-library/react";
 
-const {result} =renderHook(() => useCounter(10));
 describe("useCounter", () => {
 
     test('should initialice with 10', () => {

@@ -1,4 +1,4 @@
-import { describe, test, expect } from "vitest";
+import { describe, test } from "vitest";
 import { getGifsByQuery } from "./get-gifs-by-query-action";
 import AxiosMockAdapter from "axios-mock-adapter";
 import { giphyApi } from "../api/giphy.api";
