@@ -1,0 +1,16 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CustomHeader > should render the title correctly properly  1`] = `
+<div>
+  <div
+    class="content-center"
+  >
+    <h1>
+      Testing Header
+    </h1>
+    <p>
+      Testing Header description
+    </p>
+  </div>
+</div>
+`;
